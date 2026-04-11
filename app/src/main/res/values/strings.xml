@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">vDetector</string>
+    <string name="accessibility_service_description">vDetector自动化检测服务\n\n功能说明：\n• 监听UI交互事件\n• 检测快速连续点击\n• 检测重复操作模式\n• 检测异常操作序列\n\n此服务用于演示如何检测自动化软件的运行特征。</string>
+</resources>
